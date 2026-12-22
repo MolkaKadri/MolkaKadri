@@ -19,6 +19,7 @@ I’m passionate about programming, technology, and building things that solve r
 * Web: HTML, CSS, JavaScript
 * Tools: Git, GitHub
 
+
 🚀 My Goals
 
 * Build meaningful projects.
