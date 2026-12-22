@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="42" viewBox="0 0 152 42" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="152" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131E33" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="152" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.65" />
+      <stop offset="45%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.25" />
+      <animate attributeName="x1" values="-60;180;-60" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="92;332;92" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="150.5" height="40.5" rx="10" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.2" />
+  <rect x="10" y="9" width="24" height="24" rx="6" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="0.8" />
+  <g transform="translate(14.8, 13.8) scale(0.6)" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M22 10L12 5L2 10L12 15L22 10Z" />
+    <path d="M6 12.5V16.5C6 18.2 8.7 19.5 12 19.5C15.3 19.5 18 18.2 18 16.5V12.5" />
+    <path d="M22 10V15" />
+  </g>
+  <text x="43" y="18" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#94A3B8">EDUCATION</text>
+  <text x="43" y="31" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">CPI2 · FSB</text>
+</svg>
