@@ -1,16 +1,31 @@
-## Hi there 👋
+Hey, I’m Molka 👋
 
-<!--
-**molkakadri-lang/molkakadri-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Aspiring Software Engineer 💻
 
-Here are some ideas to get you started:
+🎓 Currently pursuing my studies in Computer Science (CPI2) in Tunisia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m passionate about programming, technology, and building things that solve real problems.
+
+👩‍💻 About Me
+
+* 🌱 Currently learning and improving my development skills.
+* 💡 Interested in Software Engineering and Web Development.
+* 🐍 Exploring Python, Java and C.
+* 🎯 Always looking for opportunities to learn and grow.
+
+🛠️ Tech Stack
+
+* Languages: Python, C, Java, SQL
+* Web: HTML, CSS, JavaScript
+* Tools: Git, GitHub
+
+🚀 My Goals
+
+* Build meaningful projects.
+* Strengthen my problem-solving skills.
+* Explore new technologies.
+* Become a skilled Software Engineer.
+
+📫 Let’s Connect
+
+Feel free to explore my repositories and follow my journey!
