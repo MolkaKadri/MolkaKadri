@@ -5,7 +5,7 @@
   <br /><br />
 
   <!-- Animated Typing Text -->
-  <a href="https://github.com/molkakadri-lang">
+  <a href="https://github.com/MolkaKadri">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=640&height=42&lines=2nd-Year+CS+Student+%40+FSB+Tunisia;Software+Engineering+%26+Web+Development;Python+%7C+C+%7C+Java+%7C+SQL+%7C+JavaScript;Always+Learning+%26+Building+New+Things" alt="Animated intro" />
   </a>
 
@@ -19,7 +19,7 @@
 
   <br /><br />
 
-  <img src="https://komarev.com/ghpvc/?username=molkakadri-lang&label=PROFILE+VIEWS&color=2DD4BF&style=flat-square&labelColor=0F172A" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=MolkaKadri&label=PROFILE+VIEWS&color=2DD4BF&style=flat-square&labelColor=0F172A" alt="Profile views" />
 </div>
 
 <br />
@@ -28,7 +28,7 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **Molka Kadri** (`@molkakadri-lang`) — a **2nd-year Integrated Preparatory Cycle (CPI2)** Computer Science student at **Faculté des Sciences de Bizerte (FSB)**, Tunisia.
+Hi, I'm **Molka Kadri** (`@MolkaKadri`) — a **2nd-year Integrated Preparatory Cycle (CPI2)** Computer Science student at **Faculté des Sciences de Bizerte (FSB)**, Tunisia.
 
 - 🎓 **Studies:** Computer Science (`CPI2`) — building strong foundations in algorithms & systems
 - 💡 **Interests:** **Software Engineering** & **Web Development**
@@ -67,7 +67,7 @@ Hi, I'm **Molka Kadri** (`@molkakadri-lang`) — a **2nd-year Integrated Prepara
 > ✨ *Currently building and preparing my first projects to share here — stay tuned!*
 
 <!-- Ki thabbet awel projet, na7i el commentaire hedha w 3ammar:
-- 🔹 **[Project Name](https://github.com/molkakadri-lang/REPO_NAME)** — Short description of what it does (`Python` / `C` / `Java` / `Web`)
+- 🔹 **[Project Name](https://github.com/MolkaKadri/REPO_NAME)** — Short description of what it does (`Python` / `C` / `Java` / `Web`)
 -->
 
 <br />
@@ -76,9 +76,9 @@ Hi, I'm **Molka Kadri** (`@molkakadri-lang`) — a **2nd-year Integrated Prepara
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=molkakadri-lang&show_icons=true&bg_color=0F172A&title_color=2DD4BF&text_color=FFFFFF&icon_color=2DD4BF&border_color=1E293B" alt="Molka's GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=MolkaKadri&show_icons=true&bg_color=0F172A&title_color=2DD4BF&text_color=FFFFFF&icon_color=2DD4BF&border_color=1E293B" alt="Molka's GitHub Stats" />
   &nbsp;
-  <img height="168" src="https://streak-stats.demolab.com?user=molkakadri-lang&background=0F172A&border=1E293B&stroke=1E293B&ring=2DD4BF&fire=2DD4BF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2DD4BF&sideLabels=94A3B8&dates=94A3B8" alt="Molka's GitHub Streak" />
+  <img height="168" src="https://streak-stats.demolab.com?user=MolkaKadri&background=0F172A&border=1E293B&stroke=1E293B&ring=2DD4BF&fire=2DD4BF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2DD4BF&sideLabels=94A3B8&dates=94A3B8" alt="Molka's GitHub Streak" />
 </div>
 
 <br />
@@ -97,8 +97,8 @@ Feel free to explore my repositories and follow my journey! ✨
   <a href="mailto:molka.kadri@fsb.ucar.tn">
     <img src="./assets/connect-email.svg" alt="Email - molka.kadri@fsb.ucar.tn" />
   </a>&nbsp;
-  <a href="https://github.com/molkakadri-lang">
-    <img src="./assets/connect-github.svg" alt="GitHub - @molkakadri-lang" />
+  <a href="https://github.com/MolkaKadri">
+    <img src="./assets/connect-github.svg" alt="GitHub - @MolkaKadri" />
   </a>
 </div>
 
