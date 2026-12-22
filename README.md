@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Molka Kadri - Computer Science Student (CPI2)" width="100%" />
+  <img src="./banner.png.jpeg" alt="Molka Kadri - Computer Science Student (CPI2)" width="100%" />
 
   <br /><br />
 
