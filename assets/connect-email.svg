@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="44" viewBox="0 0 248 44" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="248" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131E33" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="248" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.3" />
+      <animate attributeName="x1" values="-80;280;-80" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="168;528;168" dur="6.5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="246.5" height="42.5" rx="11" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.2" />
+  <rect x="10" y="10" width="24" height="24" rx="6" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="0.8" />
+  <g transform="translate(15.2, 15.2) scale(0.57)" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="2" y="4" width="20" height="16" rx="3" />
+    <path d="M2 7L12 13.5L22 7" />
+  </g>
+  <text x="43" y="19" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#94A3B8">EMAIL</text>
+  <text x="43" y="32" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11.2" font-weight="600" fill="#F8FAFC">molka.kadri@fsb.ucar.tn</text>
+  <g transform="translate(222, 15.5) scale(0.55)" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85">
+    <path d="M7 17L17 7M9 7H17V15" />
+  </g>
+</svg>
