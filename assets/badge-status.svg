@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="42" viewBox="0 0 188 42" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="188" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131E33" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="188" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.3" />
+      <animate attributeName="x1" values="-80;210;-80" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="108;398;108" dur="5.5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="186.5" height="40.5" rx="10" fill="url(#bg)" stroke="url(#stroke)" stroke-width="1.2" />
+  <rect x="10" y="9" width="24" height="24" rx="6" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="0.8" />
+  <circle cx="22" cy="21" r="4" fill="#2DD4BF" opacity="0.5">
+    <animate attributeName="r" values="3.5;9;3.5" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="22" cy="21" r="3.6" fill="#2DD4BF" />
+  <text x="43" y="18" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.09em" fill="#94A3B8">STATUS</text>
+  <text x="43" y="31" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Building &amp; Learning</text>
+</svg>
